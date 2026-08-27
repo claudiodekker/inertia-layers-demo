@@ -21,24 +21,24 @@ The setup is deliberately as static and cheap as possible: no database resource,
 1. Create a new app from this repository (branch `main`).
 2. **Build commands** (replace the defaults; there is no npm step):
 
-   ```shell
-   composer install --no-dev --no-interaction
-   touch database/database.sqlite
-   php artisan migrate --force --seed
-   php artisan optimize
-   ```
+    ```shell
+    composer install --no-dev --no-interaction
+    touch database/database.sqlite
+    php artisan migrate --force --seed
+    php artisan optimize
+    ```
 
 3. **Deploy commands**: none. Leave them empty; deploy-command filesystem changes are discarded anyway.
 4. **Environment variables**:
 
-   ```ini
-   APP_ENV=production
-   APP_DEBUG=false
-   DB_CONNECTION=sqlite
-   SESSION_DRIVER=cookie
-   QUEUE_CONNECTION=sync
-   CACHE_STORE=file
-   ```
+    ```ini
+    APP_ENV=production
+    APP_DEBUG=false
+    DB_CONNECTION=sqlite
+    SESSION_DRIVER=cookie
+    QUEUE_CONNECTION=sync
+    CACHE_STORE=file
+    ```
 
 5. **Compute**: smallest Flex size, autoscaling "None", **Scale to Zero** enabled.
 6. Deploy. The free `*.laravel.cloud` domain it gets is the demo URL.
