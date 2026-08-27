@@ -1,0 +1,12 @@
+allowBuilds:
+    unrs-resolver: true
+    vue-demi: true
+
+minimumReleaseAgeExclude:
+    - '@inertiajs/core'
+    - '@inertiajs/vite'
+    - '@inertiajs/vue3'
+
+overrides:
+    '@inertiajs/core': file:vendor-js/inertiajs-core.tgz
+    '@inertiajs/vue3': file:vendor-js/inertiajs-vue3.tgz
