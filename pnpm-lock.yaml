@@ -121,7 +121,7 @@ packages:
     resolution: {integrity: sha512-HzHKCNVxnGS35r9fCHBc3+uCnjw9IWIlCPL683cGgM9Kgj2BiAl8x1mS7vtvP6F9S/e/q4O6MApwSHj8hNLGfw==}
 
   '@inertiajs/core@file:vendor-js/inertiajs-core.tgz':
-    resolution: {integrity: sha512-rfuOan4Z9STzAPWPos/mG5QLlwPKpQZk1atj5Fk7EZL75t/L4GSnlTZhodUKcA+FCPR7DzJOpNExRFvwjdvN0A==, tarball: file:vendor-js/inertiajs-core.tgz}
+    resolution: {integrity: sha512-934nPmuka0PucQRB4n0KB3toc/Mfmj7DjDCr/opQ8XgdMCyKFEzUCLqkOMbd+7elG8LRNQnkya8ZHxfLfyJcxw==, tarball: file:vendor-js/inertiajs-core.tgz}
     version: 3.7.0
     peerDependencies:
       axios: ^1.15.2
@@ -135,7 +135,7 @@ packages:
       vite: ^7.0.0 || ^8.0.0
 
   '@inertiajs/vue3@file:vendor-js/inertiajs-vue3.tgz':
-    resolution: {integrity: sha512-xjph86lC7C9L+iI2ojRBcVixZgoJfr4gWEPCQthPd5Qt95rzZTlAz9r0vbKzGf4atiU2rMkMxi5oFQGyxLDzaw==, tarball: file:vendor-js/inertiajs-vue3.tgz}
+    resolution: {integrity: sha512-2HXOfdpq5Luo1UH1f/FfpWAVwbVhrmdXCVJBgpBtuKaHEumqjd/nhUiWm+96XDIH5Dd+BcJ+SP1Rjn8MgJLLVA==, tarball: file:vendor-js/inertiajs-vue3.tgz}
     version: 3.7.0
     peerDependencies:
       vue: ^3.0.0

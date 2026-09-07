@@ -1276,12 +1276,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/claudiodekker/inertia-laravel.git",
-                "reference": "35d2722dff2829e195ff6b26524801557b4b0577"
+                "reference": "e8fea0e743e33423b2dbf40812eab774c101b7cd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/claudiodekker/inertia-laravel/zipball/35d2722dff2829e195ff6b26524801557b4b0577",
-                "reference": "35d2722dff2829e195ff6b26524801557b4b0577",
+                "url": "https://api.github.com/repos/claudiodekker/inertia-laravel/zipball/e8fea0e743e33423b2dbf40812eab774c101b7cd",
+                "reference": "e8fea0e743e33423b2dbf40812eab774c101b7cd",
                 "shasum": ""
             },
             "require": {
@@ -1354,7 +1354,7 @@
             "support": {
                 "source": "https://github.com/claudiodekker/inertia-laravel/tree/layers"
             },
-            "time": "2026-08-27T14:25:55+00:00"
+            "time": "2026-09-06T12:24:12+00:00"
         },
         {
             "name": "laravel/fortify",
